@@ -1,0 +1,15 @@
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\bin\Debug\net8.0-windows\SISVeriErisimKatmani.deps.json
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\bin\Debug\net8.0-windows\SISVeriErisimKatmani.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\bin\Debug\net8.0-windows\SISVeriErisimKatmani.pdb
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\bin\Debug\net8.0-windows\SISVarliklar.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\bin\Debug\net8.0-windows\SISVarliklar.pdb
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\SISVeriErisimKatmani.csproj.AssemblyReference.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\SISVeriErisimKatmani.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\SISVeriErisimKatmani.AssemblyInfoInputs.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\SISVeriErisimKatmani.AssemblyInfo.cs
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\SISVeriErisimKatmani.csproj.CoreCompileInputs.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\SISVeriE.96529F72.Up2Date
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\SISVeriErisimKatmani.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\refint\SISVeriErisimKatmani.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\SISVeriErisimKatmani.pdb
+C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\obj\Debug\net8.0-windows\ref\SISVeriErisimKatmani.dll

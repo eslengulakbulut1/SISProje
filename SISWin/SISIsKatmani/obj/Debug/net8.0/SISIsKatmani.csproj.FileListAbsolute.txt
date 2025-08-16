@@ -1,0 +1,11 @@
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\bin\Debug\net8.0\SISIsKatmani.deps.json
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\bin\Debug\net8.0\SISIsKatmani.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\bin\Debug\net8.0\SISIsKatmani.pdb
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\obj\Debug\net8.0\SISIsKatmani.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\obj\Debug\net8.0\SISIsKatmani.AssemblyInfoInputs.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\obj\Debug\net8.0\SISIsKatmani.AssemblyInfo.cs
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\obj\Debug\net8.0\SISIsKatmani.csproj.CoreCompileInputs.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\obj\Debug\net8.0\SISIsKatmani.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\obj\Debug\net8.0\refint\SISIsKatmani.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\obj\Debug\net8.0\SISIsKatmani.pdb
+C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\obj\Debug\net8.0\ref\SISIsKatmani.dll

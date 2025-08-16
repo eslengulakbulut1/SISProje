@@ -1,0 +1,5 @@
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows7.0\SISVarliklar.csproj.AssemblyReference.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows7.0\SISVarliklar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows7.0\SISVarliklar.AssemblyInfoInputs.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows7.0\SISVarliklar.AssemblyInfo.cs
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows7.0\SISVarliklar.csproj.CoreCompileInputs.cache

@@ -1,0 +1,8 @@
+System.IndexOutOfRangeException: Cinsiyet
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at SISVeriErisimKatmani.Komut.StringGetir(SqlDataReader sdr, String alan)
+   at SISVeriErisimKatmani.Hasta.HastaBilgileriYukle(SqlDataReader sdr)
+   at SISVeriErisimKatmani.Hasta.HastalariListele(String ad, String soyad)
+   at SISIsKatmani.Hasta.HastalariListele(String ad, String soyad) in C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\Hasta.cs:line 28
+   at SISWin.FormHastaRandevuYonet.HastalariListele() in C:\Users\CASPER\Desktop\staj\SISWin\SISWin\FormHastaRandevuYonet.cs:line 72

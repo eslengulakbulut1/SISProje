@@ -1,0 +1,12 @@
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\bin\Debug\net8.0-windows\SISVarliklar.deps.json
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\bin\Debug\net8.0-windows\SISVarliklar.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\bin\Debug\net8.0-windows\SISVarliklar.pdb
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\SISVarliklar.csproj.AssemblyReference.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\SISVarliklar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\SISVarliklar.AssemblyInfoInputs.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\SISVarliklar.AssemblyInfo.cs
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\SISVarliklar.csproj.CoreCompileInputs.cache
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\SISVarliklar.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\refint\SISVarliklar.dll
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\SISVarliklar.pdb
+C:\Users\CASPER\Desktop\staj\SISWin\SISVarliklar\obj\Debug\net8.0-windows\ref\SISVarliklar.dll

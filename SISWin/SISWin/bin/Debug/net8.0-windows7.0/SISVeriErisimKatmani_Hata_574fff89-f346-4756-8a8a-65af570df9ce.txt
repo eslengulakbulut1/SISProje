@@ -1,0 +1,8 @@
+System.IndexOutOfRangeException: IptalNotu
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at SISVeriErisimKatmani.Komut.StringGetir(SqlDataReader sdr, String alan) in C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\Komut.cs:line 157
+   at SISVeriErisimKatmani.Seans.SeansBilgileriYukle(SqlDataReader sdr) in C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\Seans.cs:line 40
+   at SISVeriErisimKatmani.Seans.SonRandevuBilgisiGetir(Int32 hastaNo) in C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\Seans.cs:line 113
+   at SISIsKatmani.Seans.SonRandevuBilgisiGetir(Int32 hastaNo) in C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\Seans.cs:line 41
+   at SISWin.FormHastaRandevuYonet.RandevuBilgisiYukle() in C:\Users\CASPER\Desktop\staj\SISWin\SISWin\FormHastaRandevuYonet.cs:line 30

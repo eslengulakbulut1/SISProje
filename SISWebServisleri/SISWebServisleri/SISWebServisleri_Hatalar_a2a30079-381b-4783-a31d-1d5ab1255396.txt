@@ -1,0 +1,5 @@
+System.InvalidCastException: Unable to cast object of type 'System.Int32' to type 'System.Boolean'.
+   at SISVeriErisimKatmani.Komut.IsletBool() in C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\Komut.cs:line 86
+   at SISVeriErisimKatmani.Seans.CakismaVarMi(Int32 uzmanNo, DateTime tarih, String baslangicSaati, String bitisSaati) in C:\Users\CASPER\Desktop\staj\SISWin\SISVeriErisimKatmani\Seans.cs:line 63
+   at SISIsKatmani.Seans.Kaydet(Seans seans) in C:\Users\CASPER\Desktop\staj\SISWin\SISIsKatmani\Seans.cs:line 22
+   at SISWebServisleri.Controllers.SeansServisi.SeansKaydet(Seans seans) in C:\Users\CASPER\Desktop\staj\SISWebServisleri\SISWebServisleri\Controllers\SeansServisi.cs:line 22

@@ -1,0 +1,405 @@
+[
+  {
+    "ContainingType": "SISWebServisleri.Controllers.CalisanServisi",
+    "Method": "ParolaDegistir",
+    "RelativePath": "api/CalisanServisi/{calisanNo}/parola",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "calisanNo",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "model",
+        "Type": "SISWebServisleri.Models.ParolaDegistirModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.CalisanServisi",
+    "Method": "CalisanlariListele",
+    "RelativePath": "api/CalisanServisi/Calisan-Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "soyad",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SISVarliklar.Calisan, SISVarliklar, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.CalisanServisi",
+    "Method": "CalisanGetir",
+    "RelativePath": "api/CalisanServisi/calisanGetir",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "calisanNo",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SISVarliklar.Calisan",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.CalisanServisi",
+    "Method": "KullaniciGirisiDogrula",
+    "RelativePath": "api/CalisanServisi/girisDogrula",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "SISWebServisleri.Models.GirisModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.CalisanServisi",
+    "Method": "CalisanKaydet",
+    "RelativePath": "api/CalisanServisi/Kaydet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "calisan",
+        "Type": "SISVarliklar.Calisan",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.CalisanServisi",
+    "Method": "ParolaSifirla",
+    "RelativePath": "api/CalisanServisi/parola-sifirla",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "SISWebServisleri.Models.ParolaSifirlaModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.CalisanServisi",
+    "Method": "UzmanlariListele",
+    "RelativePath": "api/CalisanServisi/Uzmanlari-Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SISVarliklar.Calisan, SISVarliklar, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.HastaController",
+    "Method": "HastaGetir",
+    "RelativePath": "api/HastaServisi/{hastaNo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hastaNo",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SISWebServisleri.DTOs.HastaDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.HastaController",
+    "Method": "HastalariListele",
+    "RelativePath": "api/HastaServisi/Hastalari-Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "soyad",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SISWebServisleri.DTOs.HastaDTO, SISWebServisleri, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.HastaController",
+    "Method": "HastaKaydet",
+    "RelativePath": "api/HastaServisi/Kaydet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hasta",
+        "Type": "SISVarliklar.Hasta",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "HastaSeanslariniListele",
+    "RelativePath": "api/SeansServisi/Hasta-Seanslari-Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hastaNo",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SISVarliklar.Seans, SISVarliklar, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "IptalEt",
+    "RelativePath": "api/SeansServisi/iptal-et",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "seans",
+        "Type": "SISVarliklar.Seans",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "NotGuncelle",
+    "RelativePath": "api/SeansServisi/not-guncelle",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "SeansNotuModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "RandevuIptalEt",
+    "RelativePath": "api/SeansServisi/randevu-iptal-et",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "RandevuModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "RandevuKaydet",
+    "RelativePath": "api/SeansServisi/randevu-kaydet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "RandevuModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "SeansKaydet",
+    "RelativePath": "api/SeansServisi/Seans-Kaydet",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "seans",
+        "Type": "SISVarliklar.Seans",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "SonRandevuBilgisiGetir",
+    "RelativePath": "api/SeansServisi/Son-Randevu-Bilgisi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hastaNo",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SISVarliklar.Seans",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "SonSeansBilgisiGetir",
+    "RelativePath": "api/SeansServisi/Son-Seans-Bilgisi",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hastaNo",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SISVarliklar.Seans",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SISWebServisleri.Controllers.SeansServisi",
+    "Method": "UzmanSeanslariListele",
+    "RelativePath": "api/SeansServisi/Uzman-Seanslari-Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uzmanNo",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SISVarliklar.Seans, SISVarliklar, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
